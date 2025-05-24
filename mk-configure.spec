@@ -2,7 +2,7 @@ Summary:	Build system written in and for bmake and UNIX tools
 Summary(pl.UTF-8):	System budowania napisany w i do użycia z bmake i narzędziami uniksowymi
 Name:		mk-configure
 Version:	0.40.0
-Release:	1
+Release:	2
 License:	BSD
 Group:		Development/Tools
 Source0:	https://downloads.sourceforge.net/mk-configure/%{name}-%{version}.tar.gz
